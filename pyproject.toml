@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "rvslice"
+version = "0.1.0"
+description = "A 'why is this value wrong?' dynamic-slicing debugger for RV32I RISC-V assembly."
+readme = "README.md"
+requires-python = ">=3.10"
+
+[project.scripts]
+rvslice-why = "rvslice.why:main"
+
+[tool.setuptools.packages.find]
+include = ["rvslice*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-v"
