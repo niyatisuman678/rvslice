@@ -151,10 +151,8 @@ The base Semester 2 assembler and simulator had four known bugs—all four now h
 
 ---
 
-## Credits & Academic Integrity
+## Credits
 
-- The base RV32I assembler and simulator started as a **Semester 2 Computer Organization team course project** (4-person team).
-  - *Original team members:* [Add your name and teammates' names here before publishing]
-- Built on top afterward: package refactoring, bug fixes, `pytest` suite, GitHub Actions CI, dynamic backward slicer (data + memory + CFG branch control dependencies), instruction bitfield inspector, and the React + Monaco + Pyodide web UI.
-- **No course grader/test files (`automatedTesting/`) or assignment PDFs are included in this repository.**
-- Please check your university/course policy before making this repository public.
+- This project started as a Semester 2 Computer Organization group assignment (4-person team) where we built a basic RISC-V assembler and simulator in Python.
+
+After the course, I put my own twist on it by turning it into a "why is this value wrong?" debugger—so I could really apply what I learned and build something useful to run in the browser.
